@@ -1,0 +1,57 @@
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.experience-item {
+  background-color: var(--bg-secondary);
+  padding: 1.5rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--accent-color);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.experience-title {
+  color: var(--text-type);
+  font-size: 1.25rem;
+}
+
+.experience-date {
+  color: var(--text-secondary);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+}
+
+.experience-desc {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.experience-bullets {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.experience-bullets li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  display: flex;
+}
+
+.bullet-dash {
+  color: var(--text-accent);
+  margin-right: 0.5rem;
+  font-family: 'Fira Code', monospace;
+}

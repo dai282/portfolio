@@ -1,0 +1,35 @@
+/* App specific styles, most use index.css */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* VS Code themed Code Block for elements showing up like a terminal/code window */
+.code-block {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 1.5rem;
+  font-family: 'Fira Code', monospace;
+  overflow-x: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin: 1.5rem 0;
+}
+
+.code-line {
+  display: flex;
+  gap: 1rem;
+}
+
+.line-number {
+  color: var(--text-secondary);
+  user-select: none;
+  width: 2rem;
+  text-align: right;
+  opacity: 0.5;
+}

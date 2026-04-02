@@ -1,0 +1,125 @@
+{
+  "personalInfo": {
+    "name": "Dai Nguyen",
+    "email": "nguyenngocdai2802@gmail.com",
+    "mobile": "+64 21 023 80408",
+    "address": "Auckland, New Zealand",
+    "github": "https://github.com/dai282",
+    "linkedin": "http://www.linkedin.com/in/nguyen-ngoc-dai",
+    "visa_status": "Post Study Work Visa (Expires 11/02/2029)"
+  },
+  "about": {
+    "summary": "Hey, this is Dai! I'm an aspiring software engineer and a sucker for learning. I like solving problems, whether through code or critical thinking. Most of my projects that I start either solve a problem that I personally face, or implements something cool that I wanted to learn and try.",
+    "origin": "I'm originally from Vietnam and I came to New Zealand in 2019 (right before Covid) to pursue my studies. New Zealand is a beautiful country and I feel lucky to be able to travel around and explore it's breathtaking landscapes during holidays. My favourite destinations so far have been Lake Tekapo and Mount Cook in South Island.",
+    "interests": "I'm passionate about all things technology, food and video games. I'm also genuinely excited about AI and how it empowers people to do things that seemed impossible before. I sometimes think about how cool it would be if I had an AI agent that can go to the gym for me, do a full workout, and then just wirelessly Bluetooth the muscles onto my body :)"
+  },
+  "technicalSkills": {
+    "languages": [
+      "C#",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Python",
+      "C++",
+      "PHP",
+      "Java",
+      "HTML",
+      "CSS"
+    ],
+    "backend": [
+      ".NET 10",
+      "ASP.NET Core Web API",
+      "Entity Framework Core",
+      "Semantic Kernel (AI)",
+      "LINQ"
+    ],
+    "frontend": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Axios",
+      "Auth0 (OIDC/OAuth2)"
+    ],
+    "cloudAzure": [
+      "Azure Container Apps (ACA)",
+      "Static Web Apps",
+      "Cosmos DB (NoSQL + Vector)",
+      "Azure Bicep (IaC)"
+    ],
+    "cloudAWS": [
+      "AWS ECS (Fargate)",
+      "CodePipeline",
+      "RDS",
+      "AWS CDK (IaC)"
+    ],
+    "devopsTools": [
+      "Docker",
+      "GitHub Actions",
+      "Git",
+      "xUnit",
+      "Moq",
+      "Vitest",
+      "Postman",
+      "Swagger",
+      "SQL Server"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Full-Stack Financial Tracker (Personal Finance Dashboard)",
+      "date": "2025",
+      "link": "Github: Link",
+      "description": "A comprehensive dashboard for tracking personal expenses with interactive data visualization.",
+      "bullets": [
+        "Architecture: Built a dynamic UI with React and Recharts, connected to a robust .NET 10 REST API secured with JWT authentication.",
+        "Infrastructure (AWS): Constructed a self-mutating CI/CD pipeline using AWS CDK to deploy containerized services to AWS ECS (Fargate).",
+        "Data & Persistence: Managed relational data using SQL Server and Entity Framework Core, utilizing automatic migrations and data seeding.",
+        "Quality Assurance & DevOps: Achieved 60%+ code coverage using xUnit and FluentAssertions, and containerized the local development environment using Docker and .NET Aspire."
+      ]
+    },
+    {
+      "title": "AI-Powered Journaling Platform (The Modern Stoic)",
+      "date": "2025",
+      "link": "Github: Link",
+      "description": "An intelligent journaling application leveraging RAG (Retrieval-Augmented Generation) to provide philosophical feedback via an AI agent.",
+      "bullets": [
+        "Architecture & Development: Engineered a scalable .NET 10 Web API using Clean Architecture principles coupled with a responsive React/TypeScript frontend.",
+        "Infrastructure (Azure): Automated provisioning of Azure Container Apps and Static Web Apps using Azure Bicep (IaC) and GitHub Actions.",
+        "Data & Vector Search: Utilized Azure Cosmos DB for NoSQL with Vector Indexing to store and semantically retrieve Stoic wisdom.",
+        "Quality Assurance & DevOps: Local containerization using Aspire and Docker for cloud deployment. Testing with xUnit and Vitest, 95% frontend test code coverage.",
+        "AI Implementation: Integrated Microsoft Semantic Kernel and local ONNX embeddings to run cost-effective, low-latency AI inference directly within the container."
+      ]
+    },
+    {
+      "title": "Blockchain Fraud Detection Project",
+      "date": "2024",
+      "link": "Github: Link",
+      "description": "3rd Year Capstone Project at AUT. Fraud detection algorithm utilizing machine learning and blockchain API integration. Written with Python.",
+      "bullets": [
+        "Agile Development: Took the role of the SCRUM master and was responsible for organizing team stand-ups, planning development sprints, code reviews, documentation, and communicating with stakeholders.",
+        "Data: Integrated Etherscan Blockchain API to pull historical transactions and storing them in SQLite database.",
+        "Machine Learning: Trained the Random Forest Classifier model on 10+ GB of transactional data, utilizing statistical analysis and rule based labelling to classify fraudulent wallets."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer and Information Sciences (BCIS) & Bachelor of Business (BBUS)",
+      "institution": "Auckland University of Technology",
+      "duration": "Feb 2022 - Nov 2025",
+      "majors": "Software Development & Information Systems",
+      "achievements": "8.17/9.0 GPA. Top 10% Graduate"
+    }
+  ],
+  "extracurricular": [
+    {
+      "title": "President",
+      "organization": "AUT Animation, Comics, and Games Club",
+      "duration": "2024 - 2025",
+      "bullets": [
+        "Led the university’s largest social club (700+ members).",
+        "Chaired executive meetings, managed budget allocation, and successfully secured external sponsorships for large-scale events."
+      ]
+    }
+  ]
+}
